@@ -1,37 +1,28 @@
 # Yanime アニメ
 
-<p align="center">
-  <img src="https://img.shields.io/github/v/release/suadatbiniqbal7/yanime-release?style=flat-square&color=ec4899&label=version" />
-  <img src="https://img.shields.io/github/downloads/suadatbiniqbal7/yanime-release/total?style=flat-square&color=ec4899&label=downloads" />
-  <img src="https://img.shields.io/github/release-date/suadatbiniqbal7/yanime-release?style=flat-square&color=ec4899&label=last%20updated" />
-  <a href="https://discord.gg/YOUR_INVITE"><img src="https://img.shields.io/badge/Discord-Community-5865F2?style=flat-square&logo=discord&logoColor=white" /></a>
-</p>
+\<p align="center">
+&#x20; \<img src="no-bg.png" width="140" alt="Yanime Logo" />
+\</p>
 
-<p align="center">
-  <strong>Your anime. Your way.</strong>
-  <br />
-  Discover, stream and download anime with Yanime.
-  <br /><br />
-  <a href="https://yanime.online/"><strong>VISIT WEBSITE</strong></a> ·
-  <a href="https://github.com/suadatbiniqbal7/yanime-release/releases/latest"><strong>DOWNLOAD APK</strong></a> ·
-  <a href="https://discord.gg/YOUR_INVITE"><strong>JOIN DISCORD</strong></a>
-</p>
+\<p align="center">   \<strong>Your anime. Your way.\</strong>   \<br />   Discover, stream and download anime with Yanime. \</p>
+
+\<p align="center">   \<img src="[https://img.shields.io/github/v/release/suadatbiniqbal7/yanime-release?style=flat-square&color=ec4899&label=version](https://img.shields.io/github/v/release/suadatbiniqbal7/yanime-release?style=flat-square\&color=ec4899\&label=version)" />   \<img src="[https://img.shields.io/github/downloads/suadatbiniqbal7/yanime-release/total?style=flat-square&color=ec4899&label=downloads](https://img.shields.io/github/downloads/suadatbiniqbal7/yanime-release/total?style=flat-square\&color=ec4899\&label=downloads)" />   \<img src="[https://img.shields.io/github/release-date/suadatbiniqbal7/yanime-release?style=flat-square&color=ec4899&label=last%20updated](https://img.shields.io/github/release-date/suadatbiniqbal7/yanime-release?style=flat-square\&color=ec4899\&label=last%20updated)" />   \<a href="[https://discord.gg/CKtVxX7dDK](https://discord.gg/CKtVxX7dDK)">\<img src="[https://img.shields.io/badge/Discord-Community-5865F2?style=flat-square&logo=discord&logoColor=white](https://img.shields.io/badge/Discord-Community-5865F2?style=flat-square\&logo=discord\&logoColor=white)" />\</a> \</p>
+
+\<p align="center">   \<a href="[https://yanime.online/](https://yanime.online/)">\<strong>WEBSITE\</strong>\</a> ·   \<a href="[https://github.com/suadatbiniqbal7/yanime-release/releases/latest](https://github.com/suadatbiniqbal7/yanime-release/releases/latest)">\<strong>DOWNLOAD APK\</strong>\</a> ·   \<a href="[https://discord.gg/CKtVxX7dDK](https://discord.gg/CKtVxX7dDK)">\<strong>DISCORD\</strong>\</a> \</p>
 
 ---
 
 ## Preview
 
-<p align="center">
-  <img src="moc1.png" width="48%" />
-  <img src="moc2.png" width="48%" />
-</p>
-<p align="center">
-  <img src="moc3.png" width="48%" />
-  <img src="moc4.png" width="48%" />
-</p>
-<p align="center">
-  <img src="moc5.png" width="48%" />
-</p>
+\<p align="center">
+&#x20; \<img src="moc1.png" width="31%" />
+&#x20; \<img src="moc2.png" width="31%" />
+&#x20; \<img src="moc3.png" width="31%" />
+\</p>
+\<p align="center">
+&#x20; \<img src="moc4.png" width="31%" />
+&#x20; \<img src="moc5.png" width="31%" />
+\</p>
 
 ## About Yanime
 
@@ -55,35 +46,26 @@ A minimal interface, multiple streaming servers and a smooth viewing experience.
 
 ## Download
 
-<badge color="success">Android application</badge>
-
-<p align="center">
-  <a href="https://github.com/suadatbiniqbal7/yanime-release/releases/latest">
-    <img src="https://img.shields.io/badge/Download%20Yanime-Latest%20APK-ec4899?style=for-the-badge&logo=android&logoColor=white" />
-  </a>
-</p>
+\<p align="center">
+&#x20; \<a href="[https://github.com/suadatbiniqbal7/yanime-release/releases/latest](https://github.com/suadatbiniqbal7/yanime-release/releases/latest)">
+&#x20;   \<img src="[https://img.shields.io/badge/Download%20Yanime-Latest%20APK-ec4899?style=for-the-badge&logo=android&logoColor=white](https://img.shields.io/badge/Download%20Yanime-Latest%20APK-ec4899?style=for-the-badge\&logo=android\&logoColor=white)" />
+&#x20; \</a>
+\</p>
 
 **Installation**
 
-1. Visit the latest release below.
+1. Visit the latest release.
 2. Download the Yanime APK.
 3. Install the APK on your Android device.
 4. Launch Yanime and enjoy.
 
-**[Download Latest Version →](https://github.com/suadatbiniqbal7/yanime-release/releases/latest)**
-
-
+\<p align="center">
+&#x20; \<a href="[https://github.com/suadatbiniqbal7/yanime-release/releases](https://github.com/suadatbiniqbal7/yanime-release/releases)">\<strong>VIEW ALL RELEASES →\</strong>\</a>
+\</p>
 
 ## Stay Connected
 
-<p align="center">
-  <a href="https://yanime.online/">
-    <img src="https://img.shields.io/badge/Website-yanime.online-ec4899?style=for-the-badge" />
-  </a>
-  <a href="https://discord.gg/CKtVxX7dDK">
-    <img src="https://img.shields.io/badge/Discord-Join%20Community-5865F2?style=for-the-badge&logo=discord" />
-  </a>
-</p>
+\<p align="center">   \<a href="[https://yanime.online/](https://yanime.online/)">     \<img src="[https://img.shields.io/badge/Website-yanime.online-ec4899?style=for-the-badge](https://img.shields.io/badge/Website-yanime.online-ec4899?style=for-the-badge)" />   \</a>   \<a href="[https://discord.gg/CKtVxX7dDK](https://discord.gg/CKtVxX7dDK)">     \<img src="[https://img.shields.io/badge/Discord-Join%20Community-5865F2?style=for-the-badge&logo=discord](https://img.shields.io/badge/Discord-Join%20Community-5865F2?style=for-the-badge\&logo=discord)" />   \</a> \</p>
 
 Found a bug or have a suggestion? Join our Discord community and let us know.
 
@@ -95,10 +77,10 @@ Content availability depends on the respective content providers. Users are resp
 
 ---
 
-<p align="center">
-  <strong>Yanime · アニメを楽しもう</strong>
-  <br />
-  Made for anime fans.
-  <br /><br />
-  <sub>Discover more. Watch more. Enjoy anime.</sub>
-</p>
+\<p align="center">
+&#x20; \<img src="no-bg.png" width="55" />
+&#x20; \<br />
+&#x20; \<strong>Yanime · アニメを楽しもう\</strong>
+&#x20; \<br />
+&#x20; \<sub>Made for anime fans.\</sub>
+\</p>
