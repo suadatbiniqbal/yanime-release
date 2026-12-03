@@ -1,30 +1,41 @@
 # Yanime アニメ
 
-\<p align="center">
-&#x20; \<img src="no-bg.png" width="140" alt="Yanime Logo" />
-\</p>
+<div align="center">
 
-\<p align="center">   \<strong>Your anime. Your way.\</strong>   \<br />   Discover, stream and download anime with Yanime. \</p>
+<img src="no-bg.png" width="130" alt="Yanime Logo">
 
-\<p align="center">   \<img src="[https://img.shields.io/github/v/release/suadatbiniqbal7/yanime-release?style=flat-square&color=ec4899&label=version](https://img.shields.io/github/v/release/suadatbiniqbal7/yanime-release?style=flat-square\&color=ec4899\&label=version)" />   \<img src="[https://img.shields.io/github/downloads/suadatbiniqbal7/yanime-release/total?style=flat-square&color=ec4899&label=downloads](https://img.shields.io/github/downloads/suadatbiniqbal7/yanime-release/total?style=flat-square\&color=ec4899\&label=downloads)" />   \<img src="[https://img.shields.io/github/release-date/suadatbiniqbal7/yanime-release?style=flat-square&color=ec4899&label=last%20updated](https://img.shields.io/github/release-date/suadatbiniqbal7/yanime-release?style=flat-square\&color=ec4899\&label=last%20updated)" />   \<a href="[https://discord.gg/CKtVxX7dDK](https://discord.gg/CKtVxX7dDK)">\<img src="[https://img.shields.io/badge/Discord-Community-5865F2?style=flat-square&logo=discord&logoColor=white](https://img.shields.io/badge/Discord-Community-5865F2?style=flat-square\&logo=discord\&logoColor=white)" />\</a> \</p>
+### Your anime. Your way.
 
-\<p align="center">   \<a href="[https://yanime.online/](https://yanime.online/)">\<strong>WEBSITE\</strong>\</a> ·   \<a href="[https://github.com/suadatbiniqbal7/yanime-release/releases/latest](https://github.com/suadatbiniqbal7/yanime-release/releases/latest)">\<strong>DOWNLOAD APK\</strong>\</a> ·   \<a href="[https://discord.gg/CKtVxX7dDK](https://discord.gg/CKtVxX7dDK)">\<strong>DISCORD\</strong>\</a> \</p>
+Discover, stream and download anime with Yanime.
+
+<br>
+
+<img src="https://img.shields.io/github/v/release/suadatbiniqbal7/yanime-release?style=flat-square&color=ec4899&label=version" alt="Version">
+<img src="https://img.shields.io/github/downloads/suadatbiniqbal7/yanime-release/total?style=flat-square&color=ec4899&label=downloads" alt="Downloads">
+<img src="https://img.shields.io/github/release-date/suadatbiniqbal7/yanime-release?style=flat-square&color=ec4899&label=last%20updated" alt="Last Updated">
+
+<a href="https://yanime.online/">Website</a> ·
+<a href="https://github.com/suadatbiniqbal7/yanime-release/releases/latest">Download APK</a> ·
+<a href="https://discord.gg/CKtVxX7dDK">Discord</a>
+
+</div>
 
 ---
 
 ## Preview
 
-\<p align="center">
-&#x20; \<img src="moc1.png" width="31%" />
-&#x20; \<img src="moc2.png" width="31%" />
-&#x20; \<img src="moc3.png" width="31%" />
-\</p>
-\<p align="center">
-&#x20; \<img src="moc4.png" width="31%" />
-&#x20; \<img src="moc5.png" width="31%" />
-\</p>
+<div align="center">
 
-## About Yanime
+<img src="moc1.png" width="30%" alt="Yanime Home">
+<img src="moc2.png" width="30%" alt="Yanime Screenshot">
+<img src="moc3.png" width="30%" alt="Yanime Screenshot">
+
+<img src="moc4.png" width="30%" alt="Yanime Screenshot">
+<img src="moc5.png" width="30%" alt="Yanime Screenshot">
+
+</div>
+
+## About
 
 Yanime is an anime streaming application designed to make discovering and enjoying anime simple.
 
@@ -34,40 +45,52 @@ A minimal interface, multiple streaming servers and a smooth viewing experience.
 
 ## Features
 
-- **Explore Anime** — Discover anime across a vast collection of titles.
-- **Search** — Find your favourite anime with powerful search.
+- **Anime Discovery** — Explore a vast collection of anime titles.
+- **Powerful Search** — Find your favourite anime quickly.
 - **Free Streaming** — Watch available anime without a subscription.
-- **Offline Downloads** — Download supported episodes and watch offline.
-- **Multiple Servers** — Choose from available streaming servers.
-- **AniList Login** — Connect your AniList account.
+- **Offline Downloads** — Download supported episodes for offline viewing.
+- **Multiple Servers** — Choose between available streaming servers.
+- **AniList Integration** — Connect your AniList account.
 - **Anime Tracking** — Keep your anime activity organized with AniList.
 - **Personalization** — Customize your viewing experience.
 - **Material Design 3** — A clean, modern and minimal interface.
 
 ## Download
 
-\<p align="center">
-&#x20; \<a href="[https://github.com/suadatbiniqbal7/yanime-release/releases/latest](https://github.com/suadatbiniqbal7/yanime-release/releases/latest)">
-&#x20;   \<img src="[https://img.shields.io/badge/Download%20Yanime-Latest%20APK-ec4899?style=for-the-badge&logo=android&logoColor=white](https://img.shields.io/badge/Download%20Yanime-Latest%20APK-ec4899?style=for-the-badge\&logo=android\&logoColor=white)" />
-&#x20; \</a>
-\</p>
+<div align="center">
 
-**Installation**
+<a href="https://github.com/suadatbiniqbal7/yanime-release/releases/latest">
+<img src="https://img.shields.io/badge/DOWNLOAD-LATEST%20APK-ec4899?style=for-the-badge&logo=android&logoColor=white" alt="Download Yanime">
+</a>
 
-1. Visit the latest release.
+</div>
+
+### Installation
+
+1. Visit the [latest release](https://github.com/suadatbiniqbal7/yanime-release/releases/latest).
 2. Download the Yanime APK.
 3. Install the APK on your Android device.
 4. Launch Yanime and enjoy.
 
-\<p align="center">
-&#x20; \<a href="[https://github.com/suadatbiniqbal7/yanime-release/releases](https://github.com/suadatbiniqbal7/yanime-release/releases)">\<strong>VIEW ALL RELEASES →\</strong>\</a>
-\</p>
+## Community
 
-## Stay Connected
+<div align="center">
 
-\<p align="center">   \<a href="[https://yanime.online/](https://yanime.online/)">     \<img src="[https://img.shields.io/badge/Website-yanime.online-ec4899?style=for-the-badge](https://img.shields.io/badge/Website-yanime.online-ec4899?style=for-the-badge)" />   \</a>   \<a href="[https://discord.gg/CKtVxX7dDK](https://discord.gg/CKtVxX7dDK)">     \<img src="[https://img.shields.io/badge/Discord-Join%20Community-5865F2?style=for-the-badge&logo=discord](https://img.shields.io/badge/Discord-Join%20Community-5865F2?style=for-the-badge\&logo=discord)" />   \</a> \</p>
+<a href="https://discord.gg/CKtVxX7dDK">
+<img src="https://img.shields.io/badge/DISCORD-JOIN%20COMMUNITY-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord Community">
+</a>
+
+</div>
 
 Found a bug or have a suggestion? Join our Discord community and let us know.
+
+## Links
+
+- **Website:** https://yanime.online/
+- **Latest Release:** https://github.com/suadatbiniqbal7/yanime-release/releases/latest
+- **All Releases:** https://github.com/suadatbiniqbal7/yanime-release/releases
+- **Discord:** https://discord.gg/CKtVxX7dDK
+- **AniList:** https://anilist.co/
 
 ## Disclaimer
 
@@ -77,10 +100,12 @@ Content availability depends on the respective content providers. Users are resp
 
 ---
 
-\<p align="center">
-&#x20; \<img src="no-bg.png" width="55" />
-&#x20; \<br />
-&#x20; \<strong>Yanime · アニメを楽しもう\</strong>
-&#x20; \<br />
-&#x20; \<sub>Made for anime fans.\</sub>
-\</p>
+<div align="center">
+
+<img src="no-bg.png" width="55" alt="Yanime">
+
+**Yanime · アニメを楽しもう**
+
+<sub>Made for anime fans.</sub>
+
+</div>
